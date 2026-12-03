@@ -4,7 +4,7 @@
 
 Car SUVs led the five 2024 vehicle types in EPA real-world fuel economy, with an 18.64 MPG advantage over pickups. Horsepower alone explained little of the variation in fuel economy across 2024 Sedan/Wagon manufacturer groups. Across 2008–2024, Sedan/Wagon fleet acceleration improved overall, and 2023 had the fastest average 0–60 mph time at 7.4135 seconds.
 
-[Phase 0 proposal (PDF)](Project_Proposal.pdf) · [Project report (Word)](Automotive_Trends_Report.docx) · [Presentation (Google Slides)](https://docs.google.com/presentation/d/1D18YLLtrj_JhsBiGS3f4kUvjuJfeZZfBP6UL8Rrsonk/edit?usp=sharing) · [Presentation (PowerPoint)](Automotive_Trends_Presentation.pptx) · [Live demo guide](DEMO.md)
+[Phase 0 proposal (PDF)](Project_Proposal.pdf) · [Project report (Word)](Automotive_Trends_Report.docx) · [Presentation (Google Slides)](https://docs.google.com/presentation/d/1D18YLLtrj_JhsBiGS3f4kUvjuJfeZZfBP6UL8Rrsonk/edit?usp=sharing) · [Presentation (PowerPoint)](Automotive_Trends_Presentation.pptx)
 
 ## Motivation and dataset
 
@@ -92,7 +92,3 @@ The labs helped me understand how to turn least squares into Python code. I’d 
 ### Luis Nieves
 
 *Space reserved for Luis’s individual reflection.*
-
-## Presentation and live demo
-
-The slide talk targets 5 minutes 30 seconds. The live demo targets 5 minutes 30 seconds, for an 11-minute team slot. The demo runs the same Python used for the report, then opens the generated evidence. The [demo guide](DEMO.md) gives the commands, timing, expected results, and offline backup.
