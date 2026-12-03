@@ -91,4 +91,4 @@ The labs helped me understand how to turn least squares into Python code. I’d 
 
 ### Luis Nieves
 
-*Space reserved for Luis’s individual reflection.*
+*Write stuff here.*
