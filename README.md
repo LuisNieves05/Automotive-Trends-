@@ -83,7 +83,7 @@ Each question required a different level of comparison. Vehicle-type averages su
 
 ### Van Lawler
 
-I liked coming back to a subject that Luis and I first explored in ENGR 112. The most surprising part was how easy it was to get the right number and still describe it incorrectly. We reproduced the 18.64 MPG difference, but it belonged to Car SUVs versus pickups. The horsepower result made a similar impression on me. The slope changed direction when we excluded Tesla, which made me pay closer attention to the observations behind the equation and the differences between powertrains.
+The most surprising part was how easy it was to get the right number and still describe it incorrectly. We reproduced the 18.64 MPG difference, but it belonged to Car SUVs versus pickups. The horsepower result made a similar impression on me. The slope changed direction when we excluded Tesla, which made me pay closer attention to the observations behind the equation and the differences between powertrains.
 
 I feel more confident taking a CSV through filtering, plotting, and regression than I did at the start of the semester. I’ve also gotten better at checking the filtered rows and writing down my assumptions before interpreting a result. If I did this again, I’d record the export settings at the start, define every comparison before calculating it, and leave more time to explore separate powertrain groups. I’d also keep a short record of each decision as I went so the final report would be easier to write and verify.
 
