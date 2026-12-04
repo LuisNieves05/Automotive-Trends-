@@ -91,4 +91,10 @@ The labs helped me understand how to turn least squares into Python code. I’d 
 
 ### Luis Nieves
 
-*Write stuff here.*
+I enjoyed the opportunity to revisit a subject that Van and I initially explored in ENGR 112, especially given my personal and professional involvement in the automotive field. Having experience in automotive restoration as well as research on powertrain substitutions, I found it interesting to characterize and see the relationships to the braoder complex automotive systems rather than focusing on the narrow mechanical and design aspects. One of the most interesting findings was how the inclusion of electric vehicles influenced the relationship between horsepower and fuel economy, demonstrating how changes in automotive technology can affect traditional engineering assumptions.
+
+Throughout this project, I became more comfortable working with large datasets, filtering relevant information, implementing regression models, and interpreting results using Python. I also gained a better appreciation for the importance of understanding the context behind the data before drawing conclusions.
+
+If I were to conduct this project again, I would expand the analysis to distinguish between different powertrain types and incorporate additional variables such as vehicle weight. This could provide a better understanding of the relationship between vehicle performance and efficiency.
+
+The labs throughout the semester provided a good foundation for implementing computational and statistical methods.
