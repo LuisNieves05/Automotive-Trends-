@@ -4,7 +4,7 @@
 
 Car SUVs led the five 2024 vehicle types in EPA real-world fuel economy, with an 18.64 MPG advantage over pickups. Horsepower alone explained little of the variation in fuel economy across 2024 Sedan/Wagon manufacturer groups. Across 2008–2024, Sedan/Wagon fleet acceleration improved overall, and 2023 had the fastest average 0–60 mph time at 7.4135 seconds.
 
-[Phase 0 proposal (PDF)](Project_Proposal.pdf) · [Project report (Word)](Automotive_Trends_Report.docx) · [Presentation (Google Slides)](https://docs.google.com/presentation/d/1D18YLLtrj_JhsBiGS3f4kUvjuJfeZZfBP6UL8Rrsonk/edit?usp=sharing) · [Presentation (PowerPoint)](Automotive_Trends_Presentation.pptx)
+[Phase 0 proposal (PDF)](Project_Proposal.pdf) · [Project report (Word)](Automotive_Trends_Report.docx) · [Presentation (Google Slides)](https://docs.google.com/presentation/d/1D18YLLtrj_JhsBiGS3f4kUvjuJfeZZfBP6UL8Rrsonk/edit?usp=sharing) · [Presentation (PDF)](Automotive_Trends_Presentation.pdf)
 
 ## Motivation and dataset
 
